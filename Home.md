@@ -13,7 +13,7 @@ A basic example of usage is the following:
     import numpy as np
 
     # Choose some coordinates
-    ra, dec = 10, 100 
+    ra, dec = 10, 40 
 
     # Create an array of densities that span the entire luminosity function
     # This creates 10000 random densities by default
